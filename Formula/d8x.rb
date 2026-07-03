@@ -1,21 +1,21 @@
 class D8x < Formula
   desc "CLI for provisioning, deploying, and managing D8X trader backend infrastructure"
   homepage "https://github.com/D8-X/d8x-cli"
-  version "1.4.32"
+  version "1.4.35"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/D8-X/d8x-cli/releases/download/v1.4.32/d8x-macos-arm64.tar.gz"
-      sha256 "870b0b9eb05356955a72ce096652ffdb826d6eded57e8600ff3a7f4a6a8f040b"
+      url "https://github.com/D8-X/d8x-cli/releases/download/v1.4.35/d8x-macos-arm64.tar.gz"
+      sha256 "0d57063c7012c426d6292c8b1edf62e62cf922851e057899e285d47f66d31f6a"
     else
-      url "https://github.com/D8-X/d8x-cli/releases/download/v1.4.32/d8x-macos-amd64.tar.gz"
-      sha256 "fcef74e3adbe9f7188e7fdcd6bb7faa77704aed19924089486d2923c9a37d183"
+      url "https://github.com/D8-X/d8x-cli/releases/download/v1.4.35/d8x-macos-amd64.tar.gz"
+      sha256 "921a1eb21726438d66d83a5229f813c5f7a2f4e7ff40597ebdf07a446e34c75e"
     end
   end
 
   on_linux do
-    url "https://github.com/D8-X/d8x-cli/releases/download/v1.4.32/d8x-linux-amd64.tar.gz"
-    sha256 "27a80b8db319e5f2a6c2ec90efd8a1fa2ef338e91faf4e87a1df84a1d3ac834f"
+    url "https://github.com/D8-X/d8x-cli/releases/download/v1.4.35/d8x-linux-amd64.tar.gz"
+    sha256 "be2bb635b6243eb21d997f9493a5629b92ba58fa495e953600990655e785d216"
   end
 
   def install
